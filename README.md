@@ -1,0 +1,2 @@
+# CONFLICTDEMO
+correcting the conflict
